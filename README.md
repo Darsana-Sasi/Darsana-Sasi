@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Darsana 👋
 
-<!--
-**Darsana-Sasi/Darsana-Sasi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year BCA student learning how to build software step by step and get comfortable with real-world development workflows.
 
-Here are some ideas to get you started:
+#### 🛠️ What I Know & Practise
+- **Languages:** C, R, Java (basics)
+- **Database & Tools:** SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🌱 Currently Learning
+- **Languages & Tech:** React, DevOps
+- **Workflows & Practices:** GitHub workflows & practices
+
+#### 🎯 What I'm Focusing On
+- Getting comfortable using Git and GitHub for managing code and projects
+- Practicing core problem-solving and writing clear, readable code
+- Exploring entry-level software / IT roles and learning opportunities
+
+#### 📫 Connect with me
+- [LinkedIn](https://www.linkedin.com/in/darsana-sasi-43116141b)
+-
